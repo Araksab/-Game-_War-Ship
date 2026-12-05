@@ -19,4 +19,4 @@ A 2D top-down pirate warship game developed using **Unity** and **C#** as part o
 ## 🚀 Getting Started
 1. Clone this repository:
    ```bash
-   git clone [https://github.com/username-baginda/nama-repo.git](https://github.com/username-baginda/nama-repo.git)
+   git clone [https://github.com/Araksab/-Game-_War-Ship](https://github.com/Araksab/-Game-_War-Ship)
